@@ -1,0 +1,11 @@
+flask
+python-dotenv
+openai
+
+# standard library dependencies used explicitly in the project
+# (no pip install needed but documented for completeness)
+#sqlite3
+dataclasses
+typing
+uuid
+pathlib
